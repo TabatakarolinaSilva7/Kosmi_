@@ -1,0 +1,32 @@
+KOSMI DIGITAL MARKETING — PROJETO DO SITE
+
+ESTRUTURA
+kosmi_digital_marketing/
+  index.html
+  servicos.html
+  portfolio.html
+  contato.html
+  style.css
+  script.js
+  imagens/
+    panda-kosmi.png
+
+COMO ABRIR
+1. Extraia a pasta do arquivo ZIP.
+2. Abra a pasta no Visual Studio Code.
+3. Clique com o botão direito em index.html e escolha "Open with Live Server" (se a extensão estiver instalada).
+   Também é possível abrir index.html diretamente no navegador.
+
+TECNOLOGIAS
+- HTML5: estrutura e conteúdo das páginas.
+- CSS3: cores, fontes, espaçamentos, responsividade e animações.
+- JavaScript: menu mobile, filtros do portfólio, validação do formulário e interações.
+
+PERSONALIZAÇÕES IMPORTANTES
+- Instagram: link configurado para @kosmi_digitalmarketing.
+- WhatsApp: configurado para o número informado, com código do Brasil.
+- Facebook: o link está como página inicial do Facebook. Substitua em todos os HTMLs pelo endereço oficial da página da KOSMI quando tiver a URL.
+- Portfólio: os cards atuais são exemplos conceituais. Troque-os por imagens de trabalhos reais conforme forem criados.
+
+OBSERVAÇÃO
+O formulário valida os dados no navegador e abre o WhatsApp com a mensagem preenchida. Ele não salva nem envia dados para um banco de dados.

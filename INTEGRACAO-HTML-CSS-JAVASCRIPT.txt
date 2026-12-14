@@ -1,0 +1,34 @@
+COMO HTML, CSS E JAVASCRIPT ESTÃO INTEGRADOS NA KOSMI
+
+1) HTML + CSS
+Dentro do <head> de cada página:
+<link rel="stylesheet" href="style.css">
+
+Isso conecta o HTML ao arquivo de estilos. As classes e IDs do HTML são estilizadas no CSS.
+Exemplo:
+HTML: <button class="menu-toggle">...</button>
+CSS:  .menu-toggle { ... }
+
+2) HTML + JAVASCRIPT
+Antes do fechamento do <body> (ou no head com defer):
+<script src="script.js" defer></script>
+
+Isso conecta o HTML ao JavaScript.
+O JavaScript localiza elementos por seletores, por exemplo:
+document.querySelector('.menu-toggle')
+
+3) JAVASCRIPT + CSS
+O JavaScript também altera classes que estão definidas no CSS.
+Exemplo:
+nav.classList.toggle('open')
+No CSS existe:
+.main-nav.open { display: flex; }
+
+Assim, o JavaScript controla o comportamento e o CSS define a aparência desse comportamento.
+
+PÁGINAS DO PROJETO
+index.html, servicos.html, portfolio.html e contato.html usam o mesmo style.css e script.js.
+Dessa forma, todas compartilham a mesma identidade visual e as mesmas interações comuns.
+
+IMPORTANTE
+O projeto usa JavaScript (script.js), não Java.
